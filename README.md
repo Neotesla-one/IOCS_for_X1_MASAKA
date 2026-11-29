@@ -1,6 +1,6 @@
 # IOCS_for_X1_MASAKA
 シャープX1のHu-Monitor互換IOCS（Monitor）
-I/O誌1986年2月号のHu-Monitor互換IOCSのMASK由来。
+I/O誌1986年2月号のHu-Monitor互換IOCSのMASK（加野島 英渡執筆）由来のIOCSです。
 https://archive.org/details/Io19832/page/n325/mode/2up
 # なぜMASAKAを作ったのか
 MASK ver1.0 とSWORDをロードして動作させると行入力バッファ（$1403〜）が 
