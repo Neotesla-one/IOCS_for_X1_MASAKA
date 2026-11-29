@@ -1,3 +1,9 @@
 # IOCS_for_X1_MASAKA
 シャープX1のHu-Monitor互換IOCS（Monitor）
-現在作成中。しばらくお待ちください。
+I/O誌1986年2月号のHu-Monitor互換IOCSのMASK由来。
+https://archive.org/details/Io19832/page/n325/mode/2up
+# なぜMASAKAを作ったのか
+MASK ver1.0 とSWORDをロードして動作させると行入力バッファ（$1403〜）が 
+SWORD の先頭（$1500〜）に重なっているため、長い行を入力すると SWORD の
+先頭が上書きされて壊れることがあります。MASAKA ではバッファを移して
+この問題を解消したうえに機能をダイエットしてコンパクトにしました。
